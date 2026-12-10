@@ -1,0 +1,7 @@
+{
+  // 在文章裡貼上或拖曳圖片時，自動存到 src/assets/figure/blog/<文章檔名>/（見 WRITING.md「圖片歸檔」）
+  "markdown.copyFiles.destination": {
+    "**/src/content/blog/*.md": "/src/assets/figure/blog/${documentBaseName}/"
+  },
+  "markdown.copyFiles.overwriteBehavior": "nameIncrementally"
+}
